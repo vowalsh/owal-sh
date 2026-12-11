@@ -292,7 +292,7 @@ const Index = () => {
 const AboutSection = () => (
   <div className="terminal-output animate-section">
     <p className="text-xl text-foreground mb-2 typing-line font-semibold" style={{ animationDelay: "0s" }}>
-      V. Oliver Walsh
+      Oliver
     </p>
     <p className="text-sm text-[hsl(var(--text-secondary))] mb-5 typing-line" style={{ animationDelay: "0.1s" }}>
       applied ai engineer bridging frontier research, infrastructure, and product.
